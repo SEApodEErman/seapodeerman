@@ -9,28 +9,17 @@
 
 ˚₊‧꒰ა ♡ ໒꒱ ‧₊˚
 
-hi hi! I make osu! beatmaps and hitsounds, build cozy keyboards, and write little tools to help other mappers<br>
-(˶ᵔ ᵕ ᵔ˶)
+✿ osu! mapper and hitsounder, 150+ maps hitsounded<br>
+✿ custom keyboard enjoyer<br>
+✿ maker of little tools for mappers
 
-### ⋆˚✿˖° character profile °˖✿˚⋆
+### ⋆｡°✩ projects ✩°｡⋆
 
-**class** ⊹ hitsounder, support main<br>
-**blessings cast** ⊹ 150+ maps hitsounded<br>
-**inventory** ⊹ four custom keyboards<br>
-**adventuring since** ⊹ 2019
-
-### ⋆｡°✩ quest log ✩°｡⋆
-
-✦ **[hitsounds-rs](https://github.com/SEApodEErman/hitsounds-rs)** ✦<br>
-hitsound a song once, fit it to every difficulty
-
-✦ **[osu!ReqTrac](https://github.com/SEApodEErman/osu-ReqTrac)** ✦<br>
-keep all your mapping requests in one place
+**[hitsounds-rs](https://github.com/SEApodEErman/hitsounds-rs)** ⊹ hitsounding studio for osu!<br>
+**[osu!ReqTrac](https://github.com/SEApodEErman/osu-ReqTrac)** ⊹ mapping request tracker
 
 ⋆⁺₊⋆ ☾ ⋆⁺₊⋆
 
 [website](https://seapodeerman.top) ♡ [blog](https://seapodeerman.top/blog/) ♡ [keyboards](https://seapodeerman.top/keyboards/) ♡ [osu!](https://osu.ppy.sh/users/13866023) ♡ [twitter](https://twitter.com/seapodeerman) ♡ [ko-fi](https://ko-fi.com/seapodeerman)
-
-<sub>꒰ 小さな幸せ ꒱ a little happiness</sub>
 
 </div>
